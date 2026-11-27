@@ -1,0 +1,108 @@
+# =============================================================================
+# .gitignore for Next.js (App Router, TypeScript, Prisma & Fullstack) Projects
+# =============================================================================
+
+# Dependencies
+node_modules/
+.npm/
+.pnpm-store/
+.pnp
+.pnp.*
+
+# Yarn Berry (v2+)
+**/.yarn/*
+!**/.yarn/patches
+!**/.yarn/plugins
+!**/.yarn/releases
+!**/.yarn/sdks
+!**/.yarn/versions
+
+# Next.js Build & Output
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# Deployment & Edge Platforms
+.vercel/
+.netlify/
+.open-next/
+.serverless/
+.wrangler/
+
+# TypeScript, Monorepo & Linter Caches
+*.tsbuildinfo
+.turbo/
+.cache/
+.eslintcache
+.stylelintcache
+.prettiercache
+
+# Prisma & Local Databases (SQLite)
+**/generated/prisma/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.crt
+*.p12
+secrets.json
+credentials.json
+service-account*.json
+
+# Testing & Code Coverage
+coverage/
+.nyc_output/
+*.lcov
+test-results/
+playwright-report/
+blob-report/
+**/playwright/.cache/
+**/cypress/videos/
+**/cypress/screenshots/
+
+# Debug Logs & Temp
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+tmp/
+temp/
+
+# IDEs, Editors & Local AI Configs
+**/.vscode/*
+!**/.vscode/settings.json
+!**/.vscode/tasks.json
+!**/.vscode/launch.json
+!**/.vscode/extensions.json
+!**/.vscode/*.code-snippets
+.idea/
+*.iml
+*.sw?
+**/.claude/settings.local.json
+CLAUDE.local.md
+
+# Operating System
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~

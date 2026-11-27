@@ -1,0 +1,30 @@
+{
+  "name": "21.prisma",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "prisma:generate": "prisma generate --config prisma7.config.ts",
+    "prisma:push": "prisma db push --config prisma7.config.ts",
+    "prisma:studio": "prisma7 studio --config prisma7.config.ts",
+    "test": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@prisma/prisma7": "^7.10.1",
+    "@types/node": "^26.6.6",
+    "dotenv": "^18.0.10",
+    "prisma": "7.10.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/client": "7.10.1",
+    "better-sqlite3": "^13.2.0"
+  }
+}
